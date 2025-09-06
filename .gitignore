@@ -1,16 +1,24 @@
-*.iml
-.kotlin
-.gradle
-!composeApp/build/dist/wasmJs/productionExecutable/**
-**/build/
-xcuserdata
-!src/**/build/
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration
 local.properties
-.idea
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# MacOS
 .DS_Store
-captures
-.externalNativeBuild
-.cxx
+
+# Android NDK / C++
+.externalNativeBuild/
+.cxx/
+
+# iOS Xcode
+xcuserdata/
 *.xcodeproj/*
 !*.xcodeproj/project.pbxproj
 !*.xcodeproj/xcshareddata/
@@ -18,8 +26,9 @@ captures
 !*.xcworkspace/contents.xcworkspacedata
 **/xcshareddata/WorkspaceSettings.xcsettings
 
-# Project exclude paths
-/composeApp/
-/gradle/
-/iosApp/
-/kotlin-js-store/
+# Captures
+captures/
+
+# Kotlin JS
+.kotlin/
+kotlin-js-store/
